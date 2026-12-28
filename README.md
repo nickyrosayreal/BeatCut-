@@ -1,110 +1,4 @@
-# 🎬 BeatCut — Graba reels de tu DAW, gratis
-
-**BeatCut** es una app gratuita pa' productores: graba clips verticales de tu pantalla (FL Studio, Ableton, Logic, lo que uses) con el audio directo de tu DAW, y te entrega un reel listo pa' Instagram/TikTok en **1080×1920 con audio potente (-14 LUFS)**.
-
-- ✅ **Gratis de verdad** — sin cuenta, sin límites de reels, sin marca de agua
-- ✅ **Windows y Mac** (Mac universal: Apple Silicon e Intel)
-- ✅ **BeatCut Ear** — plugin VST3 incluido pa' capturar el audio directo del master de tu DAW
-- ✅ Marco flotante simple que se mueve y se redimensiona de los 4 lados
-- ✅ Modos **Pantalla / Visuales / Video**, editor básico, QR pa' bajar el reel al teléfono
-- ✅ Español / English, tema claro y oscuro
-
-Creado por **[@nickyrosaypr](https://instagram.com/nickyrosaypr)** pa' productores como él. 🇵🇷
-
----
-
-## ⬇️ Descargar
-
-Ve a la pestaña **[Releases](../../releases)** de este repositorio y baja el archivo de tu sistema:
-
-| Tu computadora | Archivo | Tamaño |
-|---|---|---|
-| 🪟 Windows 10/11 (64-bit) | `BeatCut-2.1.14-win-x64.zip` | 42 MB |
-| 🍎 Mac (Apple Silicon o Intel, macOS 13+) | `BeatCut-macOS.zip` | 66 MB |
-| 🎧 Solo el plugin (Windows) | `BeatCut-Ear-1.0.3-win-x64.zip` | 114 KB |
-
-> El plugin BeatCut Ear **ya viene incluido** dentro de los paquetes de Windows y Mac. No tienes que bajarlo aparte.
-
----
-
-## 🪟 Instalación en Windows
-
-1. Descomprime `BeatCut-2.1.14-win-x64.zip` (clic derecho → **Extraer todo**).
-2. Abre la carpeta y haz doble clic en **BeatCut.exe**.
-3. Si Windows muestra *"Windows protegió tu PC"* (SmartScreen): clic en **Más información** → **Ejecutar de todas formas**. Pasa porque la app es gratis y no tiene firma comercial de Microsoft — es segura.
-4. **Plugin Ear:** copia la carpeta `BeatCut Ear.vst3` a `C:\Program Files\Common Files\VST3\` (te pedirá permiso de administrador: dale **Sí**).
-
-## 🍎 Instalación en Mac
-
-1. Descomprime `BeatCut-macOS.zip`.
-2. **Doble clic en `Instalar BeatCut.command`** — él solo instala la app en Aplicaciones, instala el plugin, quita la cuarentena de macOS y abre BeatCut. Cero terminal.
-   - Si macOS bloquea el instalador la primera vez: clic derecho → **Abrir** → **Abrir**.
-3. Cuando BeatCut lo pida, concede **Grabación de pantalla** en *Ajustes del Sistema → Privacidad y seguridad → Grabación de pantalla* (y Micrófono si lo vas a usar). Puede pedir cerrar y reabrir la app una vez.
-
-> La app está firmada como `nickyrosaypr` pero no notarizada por Apple (eso cuesta $99/año). Por eso el paso del instalador — hace el trabajo sucio por ti.
-
----
-
-## 🎧 Configurar BeatCut Ear en FL Studio
-
-1. FL Studio → **Options → Manage plugins → Find installed plugins**.
-2. Busca **BeatCut Ear**, márcalo como favorito (⭐).
-3. En el **Mixer**, canal **Master**, añade **BeatCut Ear** en un slot vacío. Déjalo ahí siempre — no altera tu sonido, solo escucha.
-4. Abre BeatCut y dale play al beat: el indicador **Ear** se queda fijo y activo. Ya estás grabando audio directo del DAW.
-
-*(En otros DAW es igual: busca el VST3 y ponlo en el master. En Logic no hay VST3 — usa el audio del sistema que BeatCut captura automáticamente.)*
-
----
-
-## 🎬 Grabar tu primer reel
-
-1. Abre tu DAW y BeatCut. El **marco flotante** aparece sobre tu pantalla.
-2. **Arrastra el marco** por la parte de arriba pa' apuntar a lo que quieres grabar. Redimensiona desde cualquier lado o esquina. El botón **↺** lo devuelve a su forma natural.
-3. Dale **Grabar** (en el marco o en la app). Toca tu beat. Dale **Pausar** cuando termines el clip.
-4. Mueve el marco y graba más clips si quieres — cada clip sale de donde el marco estaba.
-5. Dale **Terminar reel**: BeatCut une los clips, sube el audio a nivel de red social y guarda el MP4 en tu carpeta de Videos.
-6. En la pestaña **Reels** tienes un **código QR** pa' bajar el reel directo a tu teléfono por Wi-Fi.
-
-**Modos:** **Pantalla** graba dentro del marco · **Visuales** genera visuales que reaccionan a tu audio · **Video** graba pantalla completa y abre el editor pa' recortar.
-
----
-
-## ❓ Problemas comunes
-
-**Windows dice "Windows protegió tu PC"** → *Más información → Ejecutar de todas formas*. Normal en apps gratis sin firma comercial.
-
-**Mac dice que la app está "dañada" o no se puede abrir** → Usa el instalador `Instalar BeatCut.command` (doble clic). Si lo bloquea: clic derecho → Abrir → Abrir.
-
-**Mac no graba la pantalla / sale negro** → Falta el permiso: *Ajustes del Sistema → Privacidad y seguridad → Grabación de pantalla* → activa BeatCut, cierra y reabre la app.
-
-**Dice "ffmpeg missing"** → No debe pasar: ffmpeg viene **incluido** en ambos paquetes. Si pasa, baja el paquete de nuevo desde Releases.
-
-**El indicador Ear se conecta y desconecta** → Actualiza a esta versión (2.1.14 + Ear 1.0.3): ese bug quedó arreglado. Verifica que el plugin esté en el master y BeatCut abierto.
-
-**El reel se oye bajito** → Activa *"Audio potente (-14 LUFS)"* en Ajustes (viene encendido). Y usa el Ear pa' audio directo del DAW en vez del micrófono.
-
-**¿Necesito cuenta o pagar algo?** → No. Gratis, sin cuenta, sin límites, sin marca de agua. Pa' siempre.
-
----
-
-## 🔐 Verificar descargas (opcional, pa' techies)
-
-SHA-256 de los archivos de la v2.1.14:
-
-| Archivo | SHA-256 |
-|---|---|
-| `BeatCut-2.1.14-win-x64.zip` | `4218157a04da326102bf524b2e22394eaa73e3afff8833af02a84ff073a13d4d` |
-| `BeatCut-macOS.zip` | `6b593d25e6f566c416582d572f43e25c8b8a07d8ca962425f2bde2cd07c2dcee` |
-| `BeatCut-Ear-1.0.3-win-x64.zip` | `3a85e28c8a148458363f61d46d0265d2ec11fd67877810fc64bbc131f0580a8e` |
-| `BeatCut-2.1.14-source.zip` | `24be8d6b2029e43d634b698b6ed86e0ae651266b8bc8e79832932c951f9b07dd` |
-
-## 📜 Licencia
-
-MIT — úsalo, compártelo, modifícalo. Ver [LICENSE](LICENSE) y [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) (ffmpeg, Tauri, etc.).
-
-Hecho con ❤️ en Puerto Rico por **nickyrosaypr**.
-
----
+🌐 [English](README.md) | [Español](README.es.md)
 
 # 🎬 BeatCut — Record reels from your DAW, free
 
@@ -113,15 +7,17 @@ Hecho con ❤️ en Puerto Rico por **nickyrosaypr**.
 - ✅ **Truly free** — no account, no reel limits, no watermark
 - ✅ **Windows and Mac** (universal Mac: Apple Silicon + Intel)
 - ✅ **BeatCut Ear** — included VST3 plugin to capture audio directly from your DAW master
-- ✅ Simple floating frame, move/resize from all 4 sides
+- ✅ Simple floating frame that moves and resizes from all 4 sides
 - ✅ **Screen / Visuals / Video** modes, basic editor, QR code to download reels to your phone
 - ✅ Spanish / English, light and dark theme
 
 Created by **[@nickyrosaypr](https://instagram.com/nickyrosaypr)** for producers like him. 🇵🇷
 
+---
+
 ## ⬇️ Download
 
-Go to the **[Releases](../../releases)** tab and download your system:
+Go to the **[Releases](../../releases)** tab of this repository and download the file for your system:
 
 | Your computer | File | Size |
 |---|---|---|
@@ -129,45 +25,83 @@ Go to the **[Releases](../../releases)** tab and download your system:
 | 🍎 Mac (Apple Silicon or Intel, macOS 13+) | `BeatCut-macOS.zip` | 66 MB |
 | 🎧 Plugin only (Windows) | `BeatCut-Ear-1.0.3-win-x64.zip` | 114 KB |
 
-> BeatCut Ear is **already included** in both Windows and Mac packages.
+> BeatCut Ear is **already included** inside both the Windows and Mac packages. You don't need to download it separately.
+
+---
 
 ## 🪟 Windows install
 
 1. Unzip `BeatCut-2.1.14-win-x64.zip` (right-click → **Extract All**).
-2. Double-click **BeatCut.exe**.
-3. If SmartScreen says *"Windows protected your PC"*: click **More info** → **Run anyway**. Normal for free apps without a commercial Microsoft signature.
-4. **Ear plugin:** copy `BeatCut Ear.vst3` to `C:\Program Files\Common Files\VST3\` (allow admin).
+2. Open the folder and double-click **BeatCut.exe**.
+3. If Windows shows *"Windows protected your PC"* (SmartScreen): click **More info** → **Run anyway**. This happens because the app is free and doesn't have a commercial Microsoft signature — it's safe.
+4. **Ear plugin:** copy the `BeatCut Ear.vst3` folder to `C:\Program Files\Common Files\VST3\` (it will ask for administrator permission: click **Yes**).
 
 ## 🍎 Mac install
 
 1. Unzip `BeatCut-macOS.zip`.
-2. **Double-click `Instalar BeatCut.command`** — it installs the app, installs the plugin, removes macOS quarantine, and opens BeatCut. No terminal.
-   - If macOS blocks the installer: right-click → **Open** → **Open**.
-3. Grant **Screen Recording** when asked (*System Settings → Privacy & Security → Screen Recording*), then reopen the app if prompted.
+2. **Double-click `Instalar BeatCut.command`** — it installs the app into Applications, installs the plugin, removes the macOS quarantine, and opens BeatCut. No terminal needed.
+   - If macOS blocks the installer the first time: right-click → **Open** → **Open**.
+3. When BeatCut asks, grant **Screen Recording** in *System Settings → Privacy & Security → Screen Recording* (and Microphone if you'll use it). It may ask you to close and reopen the app once.
 
-## 🎧 BeatCut Ear in FL Studio
+> The app is signed as `nickyrosaypr` but not notarized by Apple (that costs $99/year). That's why the installer step exists — it does the dirty work for you.
 
-1. **Options → Manage plugins → Find installed plugins**, favorite **BeatCut Ear**.
-2. Put it on the **Master** channel in the Mixer and leave it there — it doesn't change your sound, it just listens.
-3. Open BeatCut, press play: the **Ear** indicator stays on. You're recording direct DAW audio.
+---
+
+## 🎧 Set up BeatCut Ear in FL Studio
+
+1. FL Studio → **Options → Manage plugins → Find installed plugins**.
+2. Find **BeatCut Ear** and mark it as a favorite (⭐).
+3. In the **Mixer**, on the **Master** channel, add **BeatCut Ear** to an empty slot. Leave it there always — it doesn't change your sound, it just listens.
+4. Open BeatCut and press play on your beat: the **Ear** indicator stays on. You're now recording direct DAW audio.
+
+*(In other DAWs it's the same: find the VST3 and put it on the master. Logic doesn't support VST3 — use the system audio BeatCut captures automatically.)*
+
+---
 
 ## 🎬 Record your first reel
 
-1. Drag the floating frame over what you want to record; resize from any side; **↺** resets it.
-2. Hit **Record**, play your beat, **Pause** to end the clip. Move the frame and record more clips.
-3. Hit **Finish reel** — clips are joined, audio is leveled for social media, MP4 saved to your Videos folder.
-4. Use the **QR code** in the Reels tab to download it to your phone over Wi-Fi.
+1. Open your DAW and BeatCut. The **floating frame** appears over your screen.
+2. **Drag the frame** by its top bar to aim at what you want to record. Resize from any side or corner. The **↺** button resets it to its natural shape.
+3. Hit **Record** (on the frame or in the app). Play your beat. Hit **Pause** when the clip is done.
+4. Move the frame and record more clips if you want — each clip captures wherever the frame was.
+5. Hit **Finish reel**: BeatCut joins the clips, levels the audio for social media, and saves the MP4 to your Videos folder.
+6. In the **Reels** tab there's a **QR code** to download the reel straight to your phone over Wi-Fi.
 
-## ❓ FAQ
+**Modes:** **Screen** records inside the frame · **Visuals** generates visuals that react to your audio · **Video** records full screen and opens the editor to trim.
 
-**SmartScreen / Gatekeeper warnings?** Normal for free unsigned-by-Apple/Microsoft apps. Windows: *More info → Run anyway*. Mac: use the included installer.
-**Black recording on Mac?** Grant Screen Recording permission and reopen the app.
-**"ffmpeg missing"?** ffmpeg is bundled in both packages — re-download from Releases if you see this.
-**Ear connecting/disconnecting?** Fixed in 2.1.14 + Ear 1.0.3 — update.
-**Account or payment?** None. Free forever, no watermark, no limits.
+---
+
+## ❓ Common problems
+
+**Windows says "Windows protected your PC"** → *More info → Run anyway*. Normal for free apps without a commercial signature.
+
+**Mac says the app is "damaged" or can't be opened** → Use the `Instalar BeatCut.command` installer (double-click). If macOS blocks it: right-click → Open → Open.
+
+**Mac doesn't record the screen / recording is black** → Missing permission: *System Settings → Privacy & Security → Screen Recording* → enable BeatCut, then close and reopen the app.
+
+**It says "ffmpeg missing"** → That shouldn't happen: ffmpeg is **bundled** in both packages. If it does, download the package again from Releases.
+
+**The Ear indicator keeps connecting and disconnecting** → Update to this version (2.1.14 + Ear 1.0.3): that bug is fixed. Make sure the plugin is on the master and BeatCut is open.
+
+**The reel sounds quiet** → Turn on *"Loud audio (-14 LUFS)"* in Settings (it's on by default). And use Ear for direct DAW audio instead of the microphone.
+
+**Do I need an account or to pay anything?** → No. Free, no account, no limits, no watermark. Forever.
+
+---
+
+## 🔐 Verify downloads (optional, for techies)
+
+SHA-256 of the v2.1.14 files:
+
+| File | SHA-256 |
+|---|---|
+| `BeatCut-2.1.14-win-x64.zip` | `4218157a04da326102bf524b2e22394eaa73e3afff8833af02a84ff073a13d4d` |
+| `BeatCut-macOS.zip` | `6b593d25e6f566c416582d572f43e25c8b8a07d8ca962425f2bde2cd07c2dcee` |
+| `BeatCut-Ear-1.0.3-win-x64.zip` | `3a85e28c8a148458363f61d46d0265d2ec11fd67877810fc64bbc131f0580a8e` |
+| `BeatCut-2.1.14-source.zip` | `24be8d6b2029e43d634b698b6ed86e0ae651266b8bc8e79832932c951f9b07dd` |
 
 ## 📜 License
 
-MIT. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+MIT — use it, share it, modify it. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) (ffmpeg, Tauri, etc.).
 
 Made with ❤️ in Puerto Rico by **nickyrosaypr**.
