@@ -1,3 +1,7 @@
+🌐 [English](README.md) | [Español](README.es.md)
+
+![BeatCut](banner.webp)
+
 # 🎬 BeatCut — Graba reels de tu DAW, gratis
 
 **BeatCut** es una app gratuita pa' productores: graba clips verticales de tu pantalla (FL Studio, Ableton, Logic, lo que uses) con el audio directo de tu DAW, y te entrega un reel listo pa' Instagram/TikTok en **1080×1920 con audio potente (-14 LUFS)**.
@@ -103,71 +107,3 @@ SHA-256 de los archivos de la v2.1.14:
 MIT — úsalo, compártelo, modifícalo. Ver [LICENSE](LICENSE) y [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) (ffmpeg, Tauri, etc.).
 
 Hecho con ❤️ en Puerto Rico por **nickyrosaypr**.
-
----
-
-# 🎬 BeatCut — Record reels from your DAW, free
-
-**BeatCut** is a free app for music producers: record vertical clips of your screen (FL Studio, Ableton, Logic, whatever you use) with audio straight from your DAW, and get a reel ready for Instagram/TikTok in **1080×1920 with loud, social-ready audio (-14 LUFS)**.
-
-- ✅ **Truly free** — no account, no reel limits, no watermark
-- ✅ **Windows and Mac** (universal Mac: Apple Silicon + Intel)
-- ✅ **BeatCut Ear** — included VST3 plugin to capture audio directly from your DAW master
-- ✅ Simple floating frame, move/resize from all 4 sides
-- ✅ **Screen / Visuals / Video** modes, basic editor, QR code to download reels to your phone
-- ✅ Spanish / English, light and dark theme
-
-Created by **[@nickyrosaypr](https://instagram.com/nickyrosaypr)** for producers like him. 🇵🇷
-
-## ⬇️ Download
-
-Go to the **[Releases](../../releases)** tab and download your system:
-
-| Your computer | File | Size |
-|---|---|---|
-| 🪟 Windows 10/11 (64-bit) | `BeatCut-2.1.14-win-x64.zip` | 42 MB |
-| 🍎 Mac (Apple Silicon or Intel, macOS 13+) | `BeatCut-macOS.zip` | 66 MB |
-| 🎧 Plugin only (Windows) | `BeatCut-Ear-1.0.3-win-x64.zip` | 114 KB |
-
-> BeatCut Ear is **already included** in both Windows and Mac packages.
-
-## 🪟 Windows install
-
-1. Unzip `BeatCut-2.1.14-win-x64.zip` (right-click → **Extract All**).
-2. Double-click **BeatCut.exe**.
-3. If SmartScreen says *"Windows protected your PC"*: click **More info** → **Run anyway**. Normal for free apps without a commercial Microsoft signature.
-4. **Ear plugin:** copy `BeatCut Ear.vst3` to `C:\Program Files\Common Files\VST3\` (allow admin).
-
-## 🍎 Mac install
-
-1. Unzip `BeatCut-macOS.zip`.
-2. **Double-click `Instalar BeatCut.command`** — it installs the app, installs the plugin, removes macOS quarantine, and opens BeatCut. No terminal.
-   - If macOS blocks the installer: right-click → **Open** → **Open**.
-3. Grant **Screen Recording** when asked (*System Settings → Privacy & Security → Screen Recording*), then reopen the app if prompted.
-
-## 🎧 BeatCut Ear in FL Studio
-
-1. **Options → Manage plugins → Find installed plugins**, favorite **BeatCut Ear**.
-2. Put it on the **Master** channel in the Mixer and leave it there — it doesn't change your sound, it just listens.
-3. Open BeatCut, press play: the **Ear** indicator stays on. You're recording direct DAW audio.
-
-## 🎬 Record your first reel
-
-1. Drag the floating frame over what you want to record; resize from any side; **↺** resets it.
-2. Hit **Record**, play your beat, **Pause** to end the clip. Move the frame and record more clips.
-3. Hit **Finish reel** — clips are joined, audio is leveled for social media, MP4 saved to your Videos folder.
-4. Use the **QR code** in the Reels tab to download it to your phone over Wi-Fi.
-
-## ❓ FAQ
-
-**SmartScreen / Gatekeeper warnings?** Normal for free unsigned-by-Apple/Microsoft apps. Windows: *More info → Run anyway*. Mac: use the included installer.
-**Black recording on Mac?** Grant Screen Recording permission and reopen the app.
-**"ffmpeg missing"?** ffmpeg is bundled in both packages — re-download from Releases if you see this.
-**Ear connecting/disconnecting?** Fixed in 2.1.14 + Ear 1.0.3 — update.
-**Account or payment?** None. Free forever, no watermark, no limits.
-
-## 📜 License
-
-MIT. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
-
-Made with ❤️ in Puerto Rico by **nickyrosaypr**.

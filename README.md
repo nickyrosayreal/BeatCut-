@@ -1,5 +1,7 @@
 🌐 [English](README.md) | [Español](README.es.md)
 
+![BeatCut](banner.webp)
+
 # 🎬 BeatCut — Record reels from your DAW, free
 
 **BeatCut** is a free app for music producers: record vertical clips of your screen (FL Studio, Ableton, Logic, whatever you use) with audio straight from your DAW, and get a reel ready for Instagram/TikTok in **1080×1920 with loud, social-ready audio (-14 LUFS)**.
